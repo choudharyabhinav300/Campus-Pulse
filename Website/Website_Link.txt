@@ -1,0 +1,9 @@
+Campus-Pulse Website
+
+Open the website using this Google Drive link:
+https://drive.google.com/file/d/1PQJETnDdq27oPSa3O8QXBvBQPxTXEEYs/view?usp=drivesdk
+
+Access note:
+Make sure Google Drive sharing is set to "Anyone with the link" with Viewer permission.
+
+The website files are externally hosted and are not included in this repository yet.
